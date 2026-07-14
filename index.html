@@ -1,1 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+<title>NAGARKURNOOL DISTRICT - AMARABAD MANDAL</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+background:#eef3f8;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#0b5394;
+padding:15px 25px;
+color:#fff;
+box-shadow:0 2px 8px rgba(0,0,0,.25);
+}
+
+.logo{
+width:70px;
+height:70px;
+object-fit:contain;
+}
+
+.title{
+text-align:center;
+flex:1;
+}
+
+.title h1{
+font-size:30px;
+margin-bottom:5px;
+}
+
+.title h2{
+font-size:18px;
+font-weight:normal;
+}
+
+.search-box{
+width:95%;
+max-width:800px;
+margin:20px auto;
+}
+
+.search-box input{
+width:100%;
+padding:14px;
+font-size:17px;
+border:1px solid #ccc;
+border-radius:10px;
+outline:none;
+}
+
+.search-box input:focus{
+border-color:#0b5394;
+}
+
+.container{
+width:95%;
+max-width:1100px;
+margin:auto;
+padding-bottom:40px;
+}
+
+.place{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#fff;
+padding:15px;
+margin-bottom:15px;
+border-radius:10px;
+box-shadow:0 2px 6px rgba(0,0,0,.15);
+transition:.3s;
+}
+
+.place:hover{
+transform:translateY(-3px);
+}
+
+.left{
+display:flex;
+align-items:center;
+gap:15px;
+}
+
+.icon{
+width:55px;
+height:55px;
+display:flex;
+justify-content:center;
+align-items:center;
+border-radius:50%;
+background:#dbeeff;
+font-size:28px;
+}
+
+.info h3{
+color:#0b5394;
+margin-bottom:5px;
+}
+
+.info p{
+color:#666;
+}
+
+.open-btn{
+background:#0b5394;
+color:#fff;
+padding:10px 18px;
+border-radius:8px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.open-btn:hover{
+background:#1565c0;
+}
+
+footer{
+background:#0b5394;
+color:#fff;
+text-align:center;
+padding:15px;
+margin-top:30px;
+}
+
+@media(max-width:768px){
+
+header{
+flex-direction:column;
+gap:12px;
+}
+
+.logo{
+width:60px;
+height:60px;
+}
+
+.place{
+flex-direction:column;
+align-items:flex-start;
+gap:15px;
+}
+
+.open-btn{
+width:100%;
+text-align:center;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<img src="ou-logo.png" alt="OU Logo" class="logo">
+
+<div class="title">
+<h1>NAGARKURNOOL DISTRICT</h1>
+<h2>AMARABAD MANDAL</h2>
+</div>
+
+<img src="otbi-logo.png" alt="OTBI Logo" class="logo">
+
+</header>
+
+<div class="search-box">
+<input
+type="text"
+id="search"
+placeholder="Search Place..."
+onkeyup="searchPlaces()">
+</div>
+
+<div class="container" id="places">
+
+<!-- 1 -->
+<div class="place">
+<div class="left">
+<div class="icon">👮</div>
+<div class="info">
+<h3>AMR-PS1</h3>
+<p>Police Station</p>
+</div>
+</div>
+<a class="open-btn" href="https://www.google.com/maps?q=16.37588,78.83026" target="_blank">Open Map</a>
+</div>
+
+<!-- 2 -->
+<div class="place">
+<div class="left">
+<div class="icon">🏫</div>
+<div class="info">
+<h3>AMR-ZPHS1</h3>
+<p>School</p>
+</div>
+</div>
+<a class="open-btn" href="https://www.google.com/maps?q=16.37395,78.8299" target="_blank">Open Map</a>
+</div>
+
+<!-- 3 -->
+<div class="place">
+<div class="left">
+<div class="icon">🏫</div>
+<div class="info">
+<h3>AMR-SCH</h3>
+<p>School</p>
+</div>
+</div>
+<a class="open-btn" href="https://www.google.com/maps?q=16.37453,78.82772" target="_blank">Open Map</a>
+</div>
+
+<!-- 4 -->
+<div class="place">
+<div class="left">
+<div class="icon">🏛️</div>
+<div class="info">
+<h3>AMR-MPDO OFF</h3>
+<p>MPDO Office</p>
+</div>
+</div>
+<a class="open-btn" href="https://www.google.com/maps?q=16.37518,78.82859" target="_blank">Open Map</a>
+</div>
+
+<!-- 5 -->
+<div class="place">
+<div class="left">
+<div class="icon">🏦</div>
+<div class="info">
+<h3>AMR-SBI</h3>
+<p>Bank</p>
+</div>
+</div>
+<a class="open-btn" href="https://www.google.com/maps?q=16.37584,78.83169" target="_blank">Open Map</a>
+</div>
+
+<!-- 6 -->
+<div class="place">
+<div class="left">
+<div class="icon">🏢</div>
+<div class="info">
+<h3>AMR-MEESEVA</h3>
+<p>Mee Seva</p>
+</div>
+</div>
+<a class="open-btn" href="https://www.google.com/maps?q=16.37623,78.834" target="_blank">Open Map</a>
+</div>
+
+<!-- 7 -->
+<div class="place">
+<div class="left">
+<div class="icon">🏥</div>
+<div class="info">
+<h3>AMR-HEALTH CARE</h3>
+<p>Health Care</p>
+</div>
+</div>
+<a class="open-btn" href="https://www.google.com/maps?q=16.37563,78.83429" target="_blank">Open Map</a>
+</div>
+
+<!-- 8 -->
+<div class="place">
+<div class="left">
+<div class="icon">🛕</div>
+<div class="info">
+<h3>AMR-TEM1</h3>
+<p>Temple</p>
+</div>
+</div>
+<a class="open-btn" href="https://www.google.com/maps?q=16.37832,78.83228" target="_blank">Open Map</a>
+</div>
+
+<!-- 9 -->
+<div class="place">
+<div class="left">
+<div class="icon">🏥</div>
+<div class="info">
+<h3>AMR-HOSP</h3>
+<p>Hospital</p>
+</div>
+</div>
+<a class="open-btn" href="https://www.google.com/maps?q=16.37679,78.83256" target="_blank">Open Map</a>
+</div>
+
+<!-- 10 -->
+<div class="place">
+<div class="left">
+<div class="icon">🕌</div>
+<div class="info">
+<h3>AMR-MASJID1</h3>
+<p>Masjid</p>
+</div>
+</div>
+<a class="open-btn" href="https://www.google.com/maps?q=16.37598,78.83274" target="_blank">Open Map</a>
+</div>
+
+<!-- 11 -->
+<div class="place">
+<div class="left">
+<div class="icon">🏫</div>
+<div class="info">
+<h3>AMR-ZPHS2</h3>
+<p>School</p>
+</div>
+</div>
+<a class="open-btn" href="https://www.google.com/maps?q=16.37396,78.83002" target="_blank">Open Map</a>
+</div>
+
+<!-- 12 -->
+<div class="place">
+<div class="left">
+<div class="icon">🏫</div>
+<div class="info">
+<h3>AMR-SCH</h3>
+<p>School</p>
+</div>
+</div>
+<a class="open-btn" href="https://www.google.com/maps?q=16.37471,78.82766" target="_blank">Open Map</a>
+</div>
+  <!-- 13 -->
+<div class="place">
+<div class="left">
+<div class="icon">🎓</div>
+<div class="info">
+<h3>AMR-GOVT CLG</h3>
+<p>Government College</p>
+</div>
+</div>
+<a class="open-btn" href="https://www.google.com/maps?q=16.37801,78.84099" target="_blank">Open Map</a>
+</div>
+
+<!-- 14 -->
+<div class="place">
+<div class="left">
+<div class="icon">🏛️</div>
+<div class="info">
+<h3>AMR-OFF</h3>
+<p>Government Office</p>
+</div>
+</div>
+<a class="open-btn" href="https://www.google.com/maps?q=16.37967,78.83759" target="_blank">Open Map</a>
+</div>
+
+<!-- 15 -->
+<div class="place">
+<div class="left">
+<div class="icon">🥐</div>
+<div class="info">
+<h3>AMR-BAKERY</h3>
+<p>Bakery</p>
+</div>
+</div>
+<a class="open-btn" href="https://www.google.com/maps?q=16.37666,78.83193" target="_blank">Open Map</a>
+</div>
+
+<!-- 16 -->
+<div class="place">
+<div class="left">
+<div class="icon">🏛️</div>
+<div class="info">
+<h3>AMR-TAHASILDAR OFF</h3>
+<p>Tahasildar Office</p>
+</div>
+</div>
+<a class="open-btn" href="https://www.google.com/maps?q=16.37456,78.82897" target="_blank">Open Map</a>
+</div>
+
+<!-- 17 -->
+<div class="place">
+<div class="left">
+<div class="icon">🏥</div>
+<div class="info">
+<h3>AMR-GOVT HEALTH</h3>
+<p>Government Health Center</p>
+</div>
+</div>
+<a class="open-btn" href="https://www.google.com/maps?q=16.37481,78.82928" target="_blank">Open Map</a>
+</div>
+
+<!-- 18 -->
+<div class="place">
+<div class="left">
+<div class="icon">🛕</div>
+<div class="info">
+<h3>AMR-TEM2</h3>
+<p>Temple</p>
+</div>
+</div>
+<a class="open-btn" href="https://www.google.com/maps?q=16.37804,78.83228" target="_blank">Open Map</a>
+</div>
+
+<!-- 19 -->
+<div class="place">
+<div class="left">
+<div class="icon">🛕</div>
+<div class="info">
+<h3>AMR-TEM3</h3>
+<p>Temple</p>
+</div>
+</div>
+<a class="open-btn" href="https://www.google.com/maps?q=16.37743,78.83135" target="_blank">Open Map</a>
+</div>
+
+<!-- 20 -->
+<div class="place">
+<div class="left">
+<div class="icon">🕌</div>
+<div class="info">
+<h3>AMR-MASJID2</h3>
+<p>Masjid</p>
+</div>
+</div>
+<a class="open-btn" href="https://www.google.com/maps?q=16.37796,78.83374" target="_blank">Open Map</a>
+</div>
+
+<!-- 21 -->
+<div class="place">
+<div class="left">
+<div class="icon">🏘️</div>
+<div class="info">
+<h3>AMR-GRAMPANCHAYAT</h3>
+<p>Grama Panchayat</p>
+</div>
+</div>
+<a class="open-btn" href="https://www.google.com/maps?q=16.37769,78.8332" target="_blank">Open Map</a>
+</div>
+
+<!-- 22 -->
+<div class="place">
+<div class="left">
+<div class="icon">🔥</div>
+<div class="info">
+<h3>AMR-GAS AGENCY</h3>
+<p>Gas Agency</p>
+</div>
+</div>
+<a class="open-btn" href="https://www.google.com/maps?q=16.37664,78.83106" target="_blank">Open Map</a>
+</div>
+
+<!-- 23 -->
+<div class="place">
+<div class="left">
+<div class="icon">💊</div>
+<div class="info">
+<h3>AMR-MEDICAL STORE</h3>
+<p>Medical Store</p>
+</div>
+</div>
+<a class="open-btn" href="https://www.google.com/maps?q=16.37685,78.83252" target="_blank">Open Map</a>
+</div>
+
+<!-- 24 -->
+<div class="place">
+<div class="left">
+<div class="icon">📱</div>
+<div class="info">
+<h3>AMR-PHONE SHOP</h3>
+<p>Mobile Phone Shop</p>
+</div>
+</div>
+<a class="open-btn" href="https://www.google.com/maps?q=16.37655,78.83536" target="_blank">Open Map</a>
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 Nagarkurnool District - Amarabad Mandal</p>
+<p>Developed using OU & OTBI Project Template</p>
+</footer>
+
+<script>
+
+function searchPlaces(){
+
+let input=document.getElementById("search").value.toLowerCase();
+let places=document.getElementsByClassName("place");
+
+for(let i=0;i<places.length;i++){
+
+let text=places[i].innerText.toLowerCase();
+
+if(text.indexOf(input)>-1){
+places[i].style.display="flex";
+}else{
+places[i].style.display="none";
+}
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
